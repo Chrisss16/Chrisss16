@@ -2,7 +2,7 @@
 
 Automation Engineering student at the **Universidad Autónoma de Querétaro (UAQ)**. Interested in electronics, control systems, and industrial automation.
 
-## 🔧 Skills & Interests
+## Skills & Interests
 
 * **Embedded Systems:** PIC18F4550, sensors, actuators, GSM & GPS modules
 * **Automation & Control:** feedback systems, instrumentation basics, error analysis
@@ -10,7 +10,7 @@ Automation Engineering student at the **Universidad Autónoma de Querétaro (UAQ
 * **Engineering Math:** differential equations, Laplace transform, complex numbers
 * **CNC & Mechatronics:** lead screws, basic electromechanical integration
 
-## 🚀 Goals
+## Goals
 
 * Grow in embedded systems and industrial automation
 * Apply control theory to real-world projects
