@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Christofer López García
+Hi, I'm Christofer López García
 
 Automation Engineering student at the **Universidad Autónoma de Querétaro (UAQ)**. Interested in electronics, control systems, and industrial automation.
 
@@ -17,6 +17,5 @@ Automation Engineering student at the **Universidad Autónoma de Querétaro (UAQ
 * Build practical, interdisciplinary engineering solutions
 
 ---
-
-⭐ Always learning, always building.
+Always learning, always building.
 
